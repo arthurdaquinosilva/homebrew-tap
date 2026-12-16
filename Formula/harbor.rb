@@ -7,29 +7,29 @@ class Harbor < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.2.1/harbor-darwin-arm64"
-      sha256 "f835705d0f9dc3196e2b3fc40f355b3eeb76d4daf9e5a6f4e4c5a124faf5ba19"
+      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.3.0/harbor-darwin-arm64"
+      sha256 "478e8aa07c9da6786d5aa22f687f0b5d54dd96803ac248346bc719b8dd990344"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.2.1/harbor-darwin-amd64"
-      sha256 "7c70ceebba15375eb59260e55e80cd5da3a7b93f9f9d93845e30a2c63940875a"
+      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.3.0/harbor-darwin-amd64"
+      sha256 "620f3d7ff88a79f4efb66535940305ef68c46a338bd4a84b20b5118214336338"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.2.1/harbor-linux-arm64"
-      sha256 "8f5b7ba92b806d0e3e669555e5fe16498218b37178b542ef39795b7c0c839826"
+      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.3.0/harbor-linux-arm64"
+      sha256 "86a1efb28b3d27e16ad50d33a211bb52e7bec4f3e357c8bf1024bc4b760c04b4"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.2.1/harbor-linux-amd64"
-      sha256 "3b8c100ed3bfaf8368e5722f948f105b5c0fdf987895f2a2f06f4c53d5ae02bf"
+      url "https://github.com/arthurdaquinosilva/harbor/releases/download/v0.3.0/harbor-linux-amd64"
+      sha256 "099fb3d9ab92c289cff5854e8f3f8179f385bcf59f4eb349f925b7793513f4ae"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/harbor/v0.2.1/docs/harbor.1"
-    sha256 "45f08b735441edd96ee0e00c57f4199fbc5ba70f0c64c642b26498ac33377c68"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/harbor/v0.3.0/docs/harbor.1"
+    sha256 "cfcf80277b91180213ee405778caebf4ff1f2a488bd487a04aca0f82fdd2f0e8"
   end
 
   def install
