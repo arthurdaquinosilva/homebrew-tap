@@ -7,28 +7,28 @@ class Tmr < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.0/tmr-darwin-arm64"
-      sha256 "9b7294f0b17d74ed4be53d3a65155ab0ce7a574d3a0e1792897c529ad0e47003"
+      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.1/tmr-darwin-arm64"
+      sha256 "1767ac71e45e80b6b966ef93f75f2b7e075f7e6b899405354c06167f2a74166b"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.0/tmr-darwin-amd64"
-      sha256 "6ae65f43f2b7b2df9cbe19070578318358564d2495c30d5315a571ac499d7175"
+      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.1/tmr-darwin-amd64"
+      sha256 "a126aa8f5b1d8eda483d8951a927c727886c5deec0f2127deab78349253afcc9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.0/tmr-linux-arm64"
-      sha256 "db68e2d5f5226a3a277e711296eb7b0465c04f949a57c9daa1cc6dcae6e73dbe"
+      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.1/tmr-linux-arm64"
+      sha256 "a2d8eefe32255144d433988aad0b520df6a04fee13a64933c6b7ee0e74ec32a3"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.0/tmr-linux-amd64"
-      sha256 "445b2108b354ab607acc105526862deb8484165b8d3d79862bab2db4d8a260a7"
+      url "https://github.com/arthurdaquinosilva/tmr/releases/download/v2.0.1/tmr-linux-amd64"
+      sha256 "b200f08557beedea6a9a164173635de63c0c958331fcbbbe49f3b1686f2f8834"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/tmr/v2.0.0/docs/tmr.1"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/tmr/v2.0.1/docs/tmr.1"
     sha256 "70d071fb6377f2cf01a1dc3f70ebc8e7887ff844f327610d54d0bc9f23b70a71"
   end
 
