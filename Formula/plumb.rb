@@ -7,29 +7,29 @@ class Plumb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.2.0/plumb-darwin-arm64"
-      sha256 "ed342c1f0ce56ddd71bd6f2ab175af00cadafde1c9e62216df5fb08b0c6c0c02"
+      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.3.0/plumb-darwin-arm64"
+      sha256 "34bcd868121852850a10cbbfe29f531c83d2be0a971a1dc5e61c7153f0375a6d"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.2.0/plumb-darwin-amd64"
-      sha256 "e0cf8cbd354f84e1e8f1e970f6abb5bee6b0faa40b46197e7f97fa107caff219"
+      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.3.0/plumb-darwin-amd64"
+      sha256 "5d0e95b680898798e797c2d3fb53b748332de651991d590f65093628baa377e5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.2.0/plumb-linux-arm64"
-      sha256 "59feef2a682260576e6cb374a6ebf470079e135b128d7d0355663615fbdc1d4b"
+      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.3.0/plumb-linux-arm64"
+      sha256 "e91bb317c2e43f236ca705a152521f3360312cbb0da880ad75c53b6d770b8893"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.2.0/plumb-linux-amd64"
-      sha256 "5735b903f932e7a9c7c4fea55e756022a0d4d1316632d812625de1c70d1102c2"
+      url "https://github.com/arthurdaquinosilva/plumb/releases/download/v0.3.0/plumb-linux-amd64"
+      sha256 "f19f94b06c90376373a8040be753373fd9610e54f877b2552d10c2eea1a57544"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/plumb/v0.2.0/docs/plumb.1"
-    sha256 "de89e3006b97dbcf72050223254fc1ee787690cbb118a4d76b78657610e2442a"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/plumb/v0.3.0/docs/plumb.1"
+    sha256 "f826229b4f7d694b7c2f07214181892956645138f2633c29457c76e3cd4dc864"
   end
 
   def install
