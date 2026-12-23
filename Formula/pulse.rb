@@ -9,29 +9,29 @@ class Pulse < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.7.2/pulse-darwin-arm64"
-      sha256 "5d68a5d87727329e79ace265098c37d7db06fb8cf9b20ba878ca1f10fd2e6e49"
+      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.8.0/pulse-darwin-arm64"
+      sha256 "987146f7093b8095578ec6ddeabe417e9aa14a15431d1d5d5b59bfbab50caecc"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.7.2/pulse-darwin-amd64"
-      sha256 "e12f139d79f3e7aad886f875324c7466def171d73804106299245a1d4b224ef9"
+      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.8.0/pulse-darwin-amd64"
+      sha256 "c98075056cdfcf6087b8b153f91a9a112d318a67ab2831044849ae88c4346d7c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.7.2/pulse-linux-arm64"
-      sha256 "02060f1c6ece64b6c5fa5d808ffc075ec7408079f5c4445a62d0c9038aa43567"
+      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.8.0/pulse-linux-arm64"
+      sha256 "01834db344b1a8ef5d2e4c5d9b9c656e4f07d8cde7210409f906c3710189fb92"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.7.2/pulse-linux-amd64"
-      sha256 "fa2b5a1f21b7e483a9b10d81194ab1f56b1aed2972ecd314b4ca7f6cd0fc999f"
+      url "https://github.com/arthurdaquinosilva/pulse/releases/download/v0.8.0/pulse-linux-amd64"
+      sha256 "88c517298dc7cb3c20e7b296c2d8e85ecefd2d38fec95c809c2d4d86290ebeec"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/pulse/v0.7.2/docs/pulse.1"
-    sha256 "89fc477d617c2d527f3d4ff2dad53fb0a8ab92221a9ef59490c1be9b27e2555c"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/pulse/v0.8.0/docs/pulse.1"
+    sha256 "8d4470bc58426f753270a8bc60f5da75197999bf1ded17e11458e0eaaeb93b83"
   end
 
   def install
