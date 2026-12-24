@@ -7,29 +7,29 @@ class Grove < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.7.0/grove-darwin-arm64"
-      sha256 "59a4fa0bfeb00d8f8003399215e7be5842080eea3ad9ce0065a5995814c37ac6"
+      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.8.0/grove-darwin-arm64"
+      sha256 "27a0ef36ff855e3363133184c3bc14a225eab01c92f31320f72c42524c0c28f1"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.7.0/grove-darwin-amd64"
-      sha256 "036f08140c6c83d3434ce86952c5eeabcf21ccc51fc680d3af33120142940e6e"
+      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.8.0/grove-darwin-amd64"
+      sha256 "664486e32c40bf01d76e6b6ad00cc7f506b88cc62ba6f69d6ddbbc3a22dcb4d9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.7.0/grove-linux-arm64"
-      sha256 "182adc449fcb662ecf60502068ca0fe01fdab198d6850bffef26963ebd38cbea"
+      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.8.0/grove-linux-arm64"
+      sha256 "35b6e3f727ba8760dcc942036a01cd1f84043c933ed7e0b4b2cdd498250e6af3"
     end
     on_intel do
-      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.7.0/grove-linux-amd64"
-      sha256 "f9d61a28ce34af459a32fd723ad486345bb529f1c55030c64431cf80284af8f8"
+      url "https://github.com/arthurdaquinosilva/grove/releases/download/v0.8.0/grove-linux-amd64"
+      sha256 "17bdfa433a2b8b932ca5a5825ba11ce4e78df7280d9f9676626ca5fba952d203"
     end
   end
 
   resource "man" do
-    url "https://raw.githubusercontent.com/arthurdaquinosilva/grove/v0.7.0/docs/grove.1"
-    sha256 "ebf71b7b6ec0d5065ba1d9a5223d7700af69e704b410d478ff9ecb2fa3f7e1ed"
+    url "https://raw.githubusercontent.com/arthurdaquinosilva/grove/v0.8.0/docs/grove.1"
+    sha256 "20ba7484307fdaf50ae836f5620feab43fb1926ceb65424b4683afa09bc212ac"
   end
 
   def install
